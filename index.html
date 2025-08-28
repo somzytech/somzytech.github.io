@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <title>Document</title>
+    <style>
+        /* 
+        primary = blue;
+        danger = red;
+        warning = yellow;
+        secondary = light grey;
+        dark = black;
+        white = white;
+        info = pale blue;
+
+
+        colour class prefixex. target either of the foreground or background.
+
+        bg- background
+        text- foreground
+
+        columns
+        every screen is being divided into into 12 equal columns and spaces.
+
+        .col = 100%
+
+        col = 100/12 ~ 8.33%;
+
+        col[1-12];
+
+        // .col-1 = (1*8.33)% = 8.33%;
+        // .col-2 = (2*8.33)% = 16.67%;
+        // .col-3 = (3*8.33)% = 24.99%; 
+        // .col-4 = (4*8.33)% = 33.32%; 
+        // .col-5 = (5*8.33)% = 41.65%; 
+        // .col-6 = (6*8.33)% = 49.98%; 
+        // .col-7= (7*8.33)% = 58.31%; 
+        // .col-8= (8*8.33)% = 66.64%; 
+        // .col-9 = (9*8.33)% = 74.97%; 
+        // .col-10 = (10*8.33)% = 83.3; 
+        // .col-11 = (11*8.33)% = 91.63; 
+        // .col-12 = (12*8.33)% = 99.96%; 
+        
+        */
+    </style>
+</head>
+<body class="bg-danger">
+
+<div class="col p-1 bg-warning my-1">.col</div>
+
+<div class="p-1 bg-dark my-1 col-1 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-2 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-3 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-4 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-5 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-6 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-7 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-8 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-9 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-10 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-11 text-white text-center">.col-</div>
+<div class="p-1 bg-dark my-1 col-12 text-white text-center">.col-</div>
+
+<br>
+<div class="container bg-dark text-white text-center">.container</div>
+<br>
+<div class="container-lg bg-dark text-white text-center">.container-lg</div>
+
+<br>
+<div class="container-fluid bg-dark text-white text-center">.container-fluid</div>
+
+
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-lg">
+        <a href="" class="navbar-brand">Logo-here</a>
+
+        <button class="navbar-toggler" data-bs-toggle="offcanvas" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="offcanvas offcanvas-start w-75" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="" class="nav-link">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+   <!--progress bar--> 
+<div class="progress col-4 m-auto my-4">
+    <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 85%">85%</div>
+</div>
+
+<!-- modal -->
+
+<div>
+    <p class="text-center">
+       <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#mod">Book Appointment</button>
+    </p>
+    <div class="modal fade" id="mod">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            Are you up to 18?
+
+            <button class="btn-close shadow-none" data-bs-dismiss="modal"></button>
+        </div>
+
+
+          <div class="modal-body">
+            <form action="" method="post">
+                <h4 class="text-center">Please Fill the required Entries</h4>
+                <div class="row">
+                    <div class="col-6">
+                        <label for="" class="form-label">First name</label>
+                        <input type="text" class="form-control" placeholder="e.g John">
+                    </div>
+                    <div class="col-6">
+                        <label for="" class="form-label">Last name</label>
+                        <input type="text" class="form-control" placeholder="e.g Doe">
+                    </div>
+                     <div >
+                        <label for="" class="form-label">Email</label>
+                        <input type="text" class="form-control" placeholder="e.g johndoe@hotmail.com">
+                     </div>
+                     <div class="my-2 mb-4">
+                        <textarea name="" id="" class="form-control" placeholder="Enter Permanent Address"></textarea>
+                     </div>
+                     <div>
+                        <input type="submit" value="Book Appointment" class="btn btn-primary form-control shadow-none">
+                     </div>
+                </div>
+            </form>
+          </div>
+
+
+          <div class="modal-footer">
+            <span class="float-end-small">
+                Powered by Bangbros
+            </span>
+          </div>
+        </div>
+      </div>  
+    </div>
+</div>
+
+    <script src="./bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
